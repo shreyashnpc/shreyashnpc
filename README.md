@@ -1,157 +1,111 @@
 <div align="center">
 
-# 👋 Hi, I'm Shreyash Pandey!
+# Shreyash Pandey
 
-### 🚀 Full Stack Developer | AI/ML Enthusiast | Networking Expert
+**AI &amp; ML student · Founder of [DropCode](https://dropcode.in) · Builder, marketer, and team lead**
 
-[![Age](https://img.shields.io/badge/Age-17-blue?style=for-the-badge&logo=calendar&logoColor=white)](https://github.com/shreyashnpc)
-[![Education](https://img.shields.io/badge/B.Tech-AI%2FML-red?style=for-the-badge&logo=graduation-cap&logoColor=white)](https://github.com/shreyashnpc)
-[![Location](https://img.shields.io/badge/Location-Mumbai%2C%20India-green?style=for-the-badge&logo=location&logoColor=white)](https://github.com/shreyashnpc)
-
-</div>
-
----
-
-<div align="center">
-
-### 💼 Current Leadership Roles
-
-[![CTO](https://img.shields.io/badge/CTO-MCShield.org-orange?style=for-the-badge&logo=shield-check&logoColor=white)](https://mcshield.org)
-[![CMO](https://img.shields.io/badge/CMO-Slice.wtf-purple?style=for-the-badge&logo=chart-line&logoColor=white)](https://slice.wtf)
+[![Location](https://img.shields.io/badge/Navi%20Mumbai%2C%20India-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/shreyashnpc)
+[![Education](https://img.shields.io/badge/B.Tech%20AI%20%26%20ML-Lokmanya%20Tilak%20College%20of%20Engineering-8957e5?style=for-the-badge&logo=graduationcap&logoColor=white)](https://github.com/shreyashnpc)
+[![Open to](https://img.shields.io/badge/Open%20to-Management%20%26%20Growth%20Roles-2ea043?style=for-the-badge&logo=target&logoColor=white)](#about-me)
 
 </div>
 
 ---
 
-### 🎯 About Me
+## About me
 
-I'm a **17-year-old** passionate and results-driven Full Stack Developer with a comprehensive skill set spanning frontend, backend, and API route development. I thrive on building robust, efficient, and scalable enterprise-grade solutions. 
+I'm an AI and Machine Learning student who builds products and then goes out and sells them. My experience spans leadership, marketing, event management, teaching and technology — usually all of it in the same week.
 
-Currently:
-- 🎓 Pursuing **B.Tech in AI/ML** from Mumbai University
-- 🛡️ Serving as **CTO @ [MCShield.org](https://mcshield.org)** - Leading a cybersecurity company creating high-performance proxies using **XDP (eXpress Data Path)** and advanced packet filtration technologies
-- 📈 Serving as **CMO @ [Slice.wtf](https://slice.wtf)** - Driving marketing strategy and growth initiatives
+I founded **[DropCode](https://dropcode.in)**, a marketplace for buying and selling git repositories, and I've served as **Chief Marketing Officer at Slice**, a hosting company, and worked as a **tech lead**. Along the way I've run Meta ad campaigns, cold-called my way into partnerships, taught AI workflows to hundreds of students, and shipped production dashboards used by real participants on real event days.
 
-I'm constantly integrating cutting-edge technologies to create innovative digital experiences, proving that age is just a number when it comes to innovation and impact! 🚀
+I'm looking for a **management role** where I can lead teams, grow a business and be measured on results.
 
 ---
 
-### 💡 What I Do
+## By the numbers
 
-<div align="center">
-
-| 🏢 Enterprise Solutions | 🌐 Full Stack Development | 🔒 Cybersecurity & Networking |
-|:---:|:---:|:---:|
-| High-performance dashboards | Frontend + Backend + APIs | XDP Proxies & Filtration |
-| AI-powered insights | React, Next.js, TypeScript | DPDK, HA Proxies, Firewalls |
-| Cost-efficient architecture | Node.js, Python, PostgreSQL | Linux Infrastructure |
-
-</div>
-
-#### 🔧 Technical Expertise
-
-- **Enterprise-Grade Dashboards**: Designed and implemented high-performance dashboards with advanced authentication, lightning-fast frontends, and integrated AI capabilities
-- **Full Stack Development**: Proficient in crafting end-to-end applications, from intuitive user interfaces to robust server-side logic and efficient API routes
-- **Cybersecurity & Networking**: 
-  - 🛡️ **XDP (eXpress Data Path)**: Building ultra-fast proxies and packet filtration systems
-  - ⚡ **DPDK**: Ultra-low latency packet processing
-  - 🔐 **HA Proxies**: High-availability and load-balancing solutions
-  - 🚧 **Firewalls**: Configuring and managing secure network perimeters
-- **AI/ML Integration**: Actively exploring and applying AI/ML principles to enhance application intelligence and automation
-- **Linux Mastery**: Highly skilled in navigating, managing, and troubleshooting Linux environments
+| | |
+|:--|:--|
+| **50 teams / 200 participants** | Rookery AI Hackathon, coordinated across three student clubs |
+| **300+ students taught** | Speaker across two days of workshop sessions |
+| **10,000+ people reached in 48 hours** | Meta ad campaign, converting to **500+ leads** |
+| **3 clubs coordinated** | AIMSA, CSI and IST — including their PR, media and management teams |
+| **20–30 person network** | Students ready to work with me across marketing, design and development |
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## Ventures & roles
+
+**Founder — [DropCode](https://dropcode.in)**
+A marketplace for selling git repositories. Product, positioning and go-to-market.
+
+**Chief Marketing Officer — Slice** *(hosting company)*
+Owned marketing strategy and growth for a hosting business.
+
+**Tech Lead**
+Led development on client and internal projects, from architecture through delivery.
+
+**Freelance Web & Flutter Developer**
+Built and shipped web and cross-platform mobile apps for independent clients.
+
+---
+
+## Community & teaching
+
+**Lokmanya Tilak College of Engineering** — Organiser
+Ran a four-day workshop and the **Rookery AI Hackathon**, coordinating three student clubs — **AIMSA, CSI and IST** — along with their PR, media and management teams. 50 teams and 200 participants showed up and shipped. I also built the **event dashboard** where students logged in and received **$20 in AI credits** to build their projects, and spoke on stage, engaging and teaching **300+ students across two days**.
+
+**P.D. Institute of Commerce and Business Studies** — Guest Faculty, *AI for Everyone* initiative
+Built the **AI Workflow Course**, live at [learn.pdinstitute.online](https://learn.pdinstitute.online), and built the institute's website at [pdinstitute.online](https://pdinstitute.online).
+
+---
+
+## Selected projects
+
+| Project | What it does | Stack |
+|:--|:--|:--|
+| **[MCShield](https://github.com/shreyashnpc/mcshield)** | Minecraft DDoS protection and proxy control dashboard — live traffic views, proxy management, mitigation controls | Next.js · TypeScript · Tailwind · Recharts |
+| **[SyncNstream](https://github.com/shreyashnpc/syncnstream)** | Short-video app MVP: scrolling vertical feed, uploads, and creator analytics | Next.js · mobile-first UI |
+| **[Data Entry Lite](https://github.com/shreyashnpc/data-entry-lite)** | Lightweight data entry app with a local ledger and zero-dependency Excel / CSV / JSON export | Web · Excel/CSV/JSON |
+| **NetAudit AI** | Multi-vendor network security compliance auditor, built for the Smart India Hackathon | AI · network config analysis |
+
+---
+
+## Toolkit
 
 <div align="center">
 
-#### Frontend
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-#### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-
-#### Networking & Security
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![XDP](https://img.shields.io/badge/XDP-FF6B6B?style=flat-square&logo=linux&logoColor=white)
-![DPDK](https://img.shields.io/badge/DPDK-4ECDC4?style=flat-square&logo=network&logoColor=white)
-
-#### AI/ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Meta Ads](https://img.shields.io/badge/Meta%20Ads-0866FF?style=flat-square&logo=meta&logoColor=white)
 
 </div>
 
 ---
 
-### 📊 GitHub Stats
+## GitHub
 
 <div align="center">
 
-[![Shreyash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shreyashnpc&show_icons=true&theme=blue-green&hide_border=true&bg_color=0D1117&title_color=3b82f6&icon_color=3b82f6)](https://github.com/shreyashnpc)
+[![Shreyash's GitHub stats](https://github-readme-stats.vercel.app/api?username=shreyashnpc&show_icons=true&theme=blue-green&hide_border=true&bg_color=0D1117&title_color=3b82f6&icon_color=3b82f6)](https://github.com/shreyashnpc)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shreyashnpc&layout=compact&theme=blue-green&hide_border=true&bg_color=0D1117&title_color=3b82f6)](https://github.com/shreyashnpc)
+[![GitHub Streak](https://streak-stats.demolab.com?user=shreyashnpc&theme=blue-green&hide_border=true&background=0D1117&ring=3b82f6&fire=3b82f6)](https://github.com/shreyashnpc)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shreyashnpc&theme=blue-green&hide_border=true&background=0D1117&ring=3b82f6&fire=3b82f6&currStreakLabel=3b82f6)](https://github.com/shreyashnpc)
-
-</div>
-
----
-
-### 🌟 Featured Projects
-
-<div align="center">
-
-#### 🏢 Enterprise Dashboard & AI Integration
-A cutting-edge enterprise dashboard designed for speed, efficiency, and minimal operational cost.
-
-| Feature | Technology |
-|:---:|:---:|
-| 🔐 Robust Authentication | Next.js + Custom Auth |
-| ⚡ High-Performance Frontend | React + TypeScript |
-| 🤖 AI-Powered Insights | TensorFlow + PyTorch |
-| 📊 Scalable Backend | Node.js + PostgreSQL |
-
-</div>
-
-#### 🛡️ MCShield.org - Cybersecurity Solutions
-Leading development of high-performance proxy solutions using XDP and advanced packet filtration.
-
-#### 📈 Slice.wtf - Marketing & Growth
-Driving marketing strategy and growth initiatives for innovative digital solutions.
-
----
-
-### 🎓 Education
-
-<div align="center">
-
-**🎓 B.Tech in Artificial Intelligence & Machine Learning**  
-📍 Mumbai University | *Ongoing*
-
-</div>
-
----
 </div>
 
 ---
 
 <div align="center">
 
-### ⚡ Fun Fact
+**DropCode** → [dropcode.in](https://dropcode.in)  ·  **Courses** → [learn.pdinstitute.online](https://learn.pdinstitute.online)
 
-*At just 17, I'm balancing academic pursuits with leadership roles in tech companies, demonstrating that age is just a number when it comes to innovation and impact!* 🚀
-
-**Feel free to explore my repositories and connect with me!** 👋
-
-[![Visitors](https://visitor-badge.laobi.icu/badge?page_id=shreyashnpc.shreyashnpc&left_color=blue&right_color=green)](https://github.com/shreyashnpc)
+If you need someone who can build the product, market it, and lead the team around it — let's talk.
 
 </div>
